@@ -1,0 +1,9 @@
+{
+  "camera": {
+    "title": "pushin", "chapter": "aperture", "keyhole": "aperture", "store": "parallax", "room": "kenburns",
+    "queue": "parallax", "stat": "shake", "chart": "pushin", "bars": "kenburns", "jar": "pushin",
+    "gauge": "shake", "quote": "kenburns", "dossier": "kenburns", "checklist": "kenburns", "ledger": "parallax",
+    "equation": "shake", "cta": "aperture"
+  },
+  "transitions": ["sweep", "pageflip", "keyhole"]
+}
